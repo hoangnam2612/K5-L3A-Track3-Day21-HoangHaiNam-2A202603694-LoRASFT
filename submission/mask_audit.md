@@ -1,4 +1,3 @@
-<!-- auto --> (bước 1 tự sinh file này; viết phần nhận xét của bạn ở cuối rồi xoá dòng auto)
 # Mask audit · A-0002 · decision 3/4
 
 Người dùng: Lo lx-0260 bi tre, doi sang xe khac phu hop giup toi.
